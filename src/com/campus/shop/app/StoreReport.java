@@ -1,4 +1,7 @@
-// Lab 3 - Task 4: move this file to src/com/campus/shop/app/
+package com.campus.shop.app;
+
+import com.campus.shop.model.Date;
+
 public class StoreReport {
     String storeName;
     Date saleDay;                        // OUR Date
@@ -9,12 +12,12 @@ public class StoreReport {
         this.saleDay = saleDay;
     }
 
-    void printHeader() {
+    public void printHeader() {
         System.out.println("=== " + storeName + " (" + saleDay + ") ===");
         reportsPrinted++;
     }
 
-    void printFooter() {
+    public void printFooter() {
         System.out.println("Reports printed: " + reportsPrinted);
     }
 
